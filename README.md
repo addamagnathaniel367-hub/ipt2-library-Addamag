@@ -1,6 +1,6 @@
 # IPT2 Week 2 Take-Home Lab: SLCB Library Catalog
 
-**Name:** Agustin  
+**Name:** Addamag
 **Section:** BSIT 3B  
 **Folder:** `ipt2-library-Addamag`
 
